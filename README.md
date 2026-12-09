@@ -1,6 +1,6 @@
 # Indian Monsoon Rainfall Nowcasting with IMERG and ERA5
 
-Code for the manuscript **"How Much Do Atmospheric Predictors Add to Deep-Learning Nowcasts of Indian Monsoon Rainfall?"** .
+ **"How Much Do Atmospheric Predictors Add to Deep-Learning Nowcasts of Indian Monsoon Rainfall?"** .
 
 The project measures how much ERA5 atmospheric predictors improve deep-learning rainfall nowcasts made from GPM IMERG satellite precipitation. It covers two regions of India during the June–September (JJAS) monsoon season.
 
