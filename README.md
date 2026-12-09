@@ -1,6 +1,6 @@
 # Indian Monsoon Rainfall Nowcasting with IMERG and ERA5
 
-Code for the manuscript **"How Much Do Atmospheric Predictors Add to Deep-Learning Nowcasts of Indian Monsoon Rainfall?"** (IEEE TGRS).
+Code for the manuscript **"How Much Do Atmospheric Predictors Add to Deep-Learning Nowcasts of Indian Monsoon Rainfall?"** .
 
 The project measures how much ERA5 atmospheric predictors improve deep-learning rainfall nowcasts made from GPM IMERG satellite precipitation. It covers two regions of India during the June–September (JJAS) monsoon season.
 
@@ -76,11 +76,6 @@ python src/model_training_and_evaluation.py --skip-plots   # without plots
 
 Results, checkpoints, logs and plots are saved in `SAVE_DIR` (default `./RESULTS_v13`).
 
-## Citation
-
-If you use this code, please cite the manuscript:
-
-> "How Much Do Atmospheric Predictors Add to Deep-Learning Nowcasts of Indian Monsoon Rainfall?", *IEEE Transactions on Geoscience and Remote Sensing*.
 
 ## Acknowledgements
 
