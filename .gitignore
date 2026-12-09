@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Data files (too large for GitHub)
+*.nc
+*.nc4
+*.HDF5
+*.h5
+*.npy
+*.npz
+
+# Model checkpoints and results
+*.pt
+*.pth
+RESULTS_*/
+
+# OS files
+.DS_Store
+Thumbs.db

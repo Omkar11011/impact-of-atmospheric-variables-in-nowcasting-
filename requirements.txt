@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+h5py
+netCDF4
+xarray
+torch
+tqdm
+matplotlib
